@@ -1,0 +1,57 @@
+{
+ "events": [
+  {
+   "event_ticker": "KXINX-26DEC08H1600",
+   "series_ticker": "KXINX",
+   "category": "Financials",
+   "title": "S&P price range on Dec 7, 2026 at 4pm EST?",
+   "markets": [
+    {
+     "ticker": "KXINX-26DEC08H1600-T7050",
+     "event_ticker": "KXINX-26DEC08H1600",
+     "strike_type": "less",
+     "cap_strike": 7050,
+     "status": "active",
+     "close_time": "2026-12-08T21:00:00Z"
+    },
+    {
+     "ticker": "KXINX-26DEC08H1600-B7062",
+     "event_ticker": "KXINX-26DEC08H1600",
+     "strike_type": "between",
+     "floor_strike": 7050,
+     "cap_strike": 7074.9999,
+     "status": "active",
+     "close_time": "2026-12-08T21:00:00Z"
+    },
+    {
+     "ticker": "KXINX-26DEC08H1600-B7087",
+     "event_ticker": "KXINX-26DEC08H1600",
+     "strike_type": "between",
+     "floor_strike": 7075,
+     "cap_strike": 7099.9999,
+     "status": "active",
+     "close_time": "2026-12-08T21:00:00Z"
+    },
+    {
+     "ticker": "KXINX-26DEC08H1600-B7112",
+     "event_ticker": "KXINX-26DEC08H1600",
+     "strike_type": "between",
+     "floor_strike": 7100,
+     "cap_strike": 7124.9999,
+     "status": "active",
+     "close_time": "2026-12-08T21:00:00Z"
+    },
+    {
+     "ticker": "KXINX-26DEC08H1600-T7124",
+     "event_ticker": "KXINX-26DEC08H1600",
+     "strike_type": "greater",
+     "floor_strike": 7124.9999,
+     "status": "active",
+     "close_time": "2026-12-08T21:00:00Z"
+    }
+   ]
+  }
+ ],
+ "milestones": [],
+ "cursor": ""
+}
