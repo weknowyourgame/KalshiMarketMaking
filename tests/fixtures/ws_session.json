@@ -1,0 +1,131 @@
+[
+ {
+  "id": 1,
+  "type": "subscribed",
+  "msg": {
+   "channel": "orderbook_delta",
+   "sid": 1
+  }
+ },
+ {
+  "id": 2,
+  "type": "subscribed",
+  "msg": {
+   "channel": "fill",
+   "sid": 2
+  }
+ },
+ {
+  "type": "orderbook_snapshot",
+  "sid": 1,
+  "seq": 1,
+  "msg": {
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "market_id": "",
+   "clock": 10,
+   "yes_dollars_fp": [
+    [
+     "0.4000",
+     "50.00"
+    ],
+    [
+     "0.4200",
+     "20.00"
+    ]
+   ],
+   "no_dollars_fp": [
+    [
+     "0.5400",
+     "30.00"
+    ]
+   ]
+  }
+ },
+ {
+  "type": "orderbook_delta",
+  "sid": 1,
+  "seq": 2,
+  "msg": {
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "market_id": "",
+   "clock": 11,
+   "price_dollars": "0.4300",
+   "delta_fp": "5.00",
+   "side": "yes",
+   "ts_ms": 1765130000000
+  }
+ },
+ {
+  "type": "fill",
+  "sid": 2,
+  "msg": {
+   "trade_id": "t1",
+   "order_id": "o1",
+   "client_order_id": "c1",
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "exchange_index": 0,
+   "is_taker": false,
+   "side": "yes",
+   "yes_price_dollars": "0.4300",
+   "count_fp": "3.00",
+   "fee_cost": "0.0000",
+   "action": "buy",
+   "outcome_side": "yes",
+   "book_side": "bid",
+   "ts": 1765130001,
+   "ts_ms": 1765130001000,
+   "post_position_fp": "3.00",
+   "purchased_side": "yes"
+  }
+ },
+ {
+  "type": "orderbook_delta",
+  "sid": 1,
+  "seq": 5,
+  "msg": {
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "market_id": "",
+   "clock": 14,
+   "price_dollars": "0.4300",
+   "delta_fp": "-5.00",
+   "side": "yes"
+  }
+ },
+ {
+  "type": "orderbook_delta",
+  "sid": 1,
+  "seq": 6,
+  "msg": {
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "market_id": "",
+   "clock": 15,
+   "price_dollars": "0.4100",
+   "delta_fp": "1.00",
+   "side": "yes"
+  }
+ },
+ {
+  "id": 4,
+  "type": "subscribed",
+  "msg": {
+   "channel": "orderbook_delta",
+   "sid": 3
+  }
+ },
+ {
+  "type": "orderbook_snapshot",
+  "sid": 3,
+  "seq": 1,
+  "msg": {
+   "market_ticker": "KXINX-26DEC07H1600-B7087",
+   "market_id": "",
+   "clock": 20,
+   "yes_dollars_fp": [
+    [
+     "0.4100",
+     "7.00"
+    ]
+   ]
+  }
+ }
+]
