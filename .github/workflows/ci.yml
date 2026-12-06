@@ -20,3 +20,5 @@ jobs:
         run: .venv/bin/ruff format --check .
       - name: Test
         run: .venv/bin/pytest -q
+      - name: Backtest smoke run
+        run: .venv/bin/kmm backtest --profile reference
